@@ -1,3 +1,3 @@
-name = str(input("Elias Aveiro:"))
+name = str(input("Leandro González:"))
 
 print("Hola " + name + ", Bienvenido/a")
